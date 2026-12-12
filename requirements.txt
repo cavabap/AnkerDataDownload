@@ -1,0 +1,2 @@
+anker-solix-api @ https://github.com/thomluther/anker-solix-api/archive/refs/heads/main.zip
+keyring>=25,<26
